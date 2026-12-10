@@ -1,0 +1,7 @@
+"mortgage_stage","mortgage_issue_group","resolved","relief_rate","monetary_rate","non_monetary_rate","late_response_rate"
+"Origination","Applying or refinancing",48918,11.0,6.6,4.0,2.94
+"Origination","Closing",25910,11.0,6.6,4.2,3.07
+"Servicing","Payment process",178234,8.1,3.5,4.2,1.48
+"Credit reporting","Credit reporting",8161,7.0,0.7,6.2,0.95
+"Servicing","Struggling to pay",167958,6.4,0.8,5.3,1.54
+"Other","Other",5422,5.0,0.1,4.7,1.90

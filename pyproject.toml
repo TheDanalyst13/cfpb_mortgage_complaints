@@ -1,0 +1,15 @@
+[project]
+name = "cfpb-mortgage-complaints"
+version = "0.1.0"
+description = "Analysis of CFPB consumer complaints comparing mortgage servicing to other financial products"
+readme = "README.md"
+authors = [
+    { name = "TheDanalyst13", email = "dkimble@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.1",
+    "psycopg2-binary>=2.9.13",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.9",
+]

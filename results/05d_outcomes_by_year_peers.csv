@@ -1,0 +1,43 @@
+"year_received","product_group","relief_rate","non_response_rate"
+2012,"Checking or savings account",35.7,0.15
+2013,"Checking or savings account",30.4,0.01
+2014,"Checking or savings account",27.1,0.03
+2015,"Checking or savings account",25.0,0.02
+2016,"Checking or savings account",28.2,0.00
+2017,"Checking or savings account",27.1,0.06
+2018,"Checking or savings account",26.6,0.08
+2019,"Checking or savings account",23.9,0.03
+2020,"Checking or savings account",20.3,0.04
+2021,"Checking or savings account",20.9,0.04
+2022,"Checking or savings account",21.9,0.03
+2023,"Checking or savings account",20.4,0.03
+2024,"Checking or savings account",22.1,0.04
+2025,"Checking or savings account",15.4,0.10
+2012,"Credit card or prepaid card",39.5,0.07
+2013,"Credit card or prepaid card",36.2,0.00
+2014,"Credit card or prepaid card",33.5,0.00
+2015,"Credit card or prepaid card",34.5,0.02
+2016,"Credit card or prepaid card",32.0,0.16
+2017,"Credit card or prepaid card",28.6,0.17
+2018,"Credit card or prepaid card",28.8,0.11
+2019,"Credit card or prepaid card",27.0,0.05
+2020,"Credit card or prepaid card",27.0,0.06
+2021,"Credit card or prepaid card",27.6,0.04
+2022,"Credit card or prepaid card",31.0,0.04
+2023,"Credit card or prepaid card",35.9,0.03
+2024,"Credit card or prepaid card",38.4,0.04
+2025,"Credit card or prepaid card",32.5,0.08
+2012,"Mortgage",16.8,0.52
+2013,"Mortgage",10.3,0.06
+2014,"Mortgage",6.3,0.04
+2015,"Mortgage",8.1,0.12
+2016,"Mortgage",6.9,0.14
+2017,"Mortgage",6.7,0.23
+2018,"Mortgage",6.6,0.28
+2019,"Mortgage",6.4,0.21
+2020,"Mortgage",7.6,0.14
+2021,"Mortgage",7.5,0.18
+2022,"Mortgage",6.7,0.12
+2023,"Mortgage",4.8,0.11
+2024,"Mortgage",4.9,0.29
+2025,"Mortgage",4.5,0.60

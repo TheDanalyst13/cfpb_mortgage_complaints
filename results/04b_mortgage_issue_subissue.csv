@@ -1,0 +1,51 @@
+"mortgage_stage","mortgage_issue_group","sub_issue","complaints","pct_of_issue"
+"Credit reporting","Credit reporting","Account status incorrect",1301,32.2
+"Credit reporting","Credit reporting","Their investigation did not fix an error on your report",718,17.7
+"Credit reporting","Credit reporting","Account information incorrect",603,14.9
+"Credit reporting","Credit reporting","Problem with personal statement of dispute",252,6.2
+"Credit reporting","Credit reporting","Reporting company used your report improperly",178,4.4
+"Credit reporting","Credit reporting","Difficulty submitting a dispute or getting information about a dispute over the phone",166,4.1
+"Credit reporting","Credit reporting","Information belongs to someone else",146,3.6
+"Credit reporting","Credit reporting","Information is missing that should be on the report",137,3.4
+"Credit reporting","Credit reporting","Was not notified of investigation status or results",86,2.1
+"Credit reporting","Credit reporting","Public record information inaccurate",77,1.9
+"Credit reporting","Credit reporting","Credit inquiries on your report that you don't recognize",66,1.6
+"Credit reporting","Credit reporting","Investigation took more than 30 days",61,1.5
+"Credit reporting","Credit reporting","Old information reappears or never goes away",49,1.2
+"Credit reporting","Credit reporting","Other problem getting your report or credit score",48,1.2
+"Credit reporting","Credit reporting","Billing dispute for services",44,1.1
+"Credit reporting","Credit reporting","Personal information incorrect",24,0.6
+"Credit reporting","Credit reporting","Received unsolicited financial product or insurance offers after opting out",23,0.6
+"Credit reporting","Credit reporting","Problem with product or service terms changing",22,0.5
+"Credit reporting","Credit reporting","Problem canceling credit monitoring or identify theft protection service",14,0.3
+"Credit reporting","Credit reporting","Received unwanted marketing or advertising",12,0.3
+"Credit reporting","Credit reporting","Didn't receive services that were advertised",10,0.2
+"Credit reporting","Credit reporting","Report provided to employer without your written authorization",5,0.1
+"Credit reporting","Credit reporting","Problem getting your free annual credit report",4,0.1
+"Origination","Applying or refinancing","Trying to communicate with the company to fix an issue with the application process",1836,23.0
+"Origination","Applying or refinancing","Application denials",1581,19.8
+"Origination","Applying or refinancing","Delays in the application process",1244,15.6
+"Origination","Applying or refinancing","Confusing or misleading advertising or marketing",1144,14.3
+"Origination","Applying or refinancing","Changes in loan terms during the application process",863,10.8
+"Origination","Applying or refinancing","Fees or costs during the application process",530,6.6
+"Origination","Applying or refinancing","Loan estimate or other related disclosures",503,6.3
+"Origination","Applying or refinancing","Negative impact of inaccurate appraisal",272,3.4
+"Origination","Closing","Trying to communicate with the company to fix an issue with the loan closing",1549,25.9
+"Origination","Closing","Closing disclosure or other related disclosures",1418,23.7
+"Origination","Closing","Delays with the closing process",1152,19.3
+"Origination","Closing","Changes in loan terms during or after closing",1074,18.0
+"Origination","Closing","Fees or costs after closing",650,10.9
+"Origination","Closing","Setting up an escrow account for taxes and insurance",137,2.3
+"Servicing","Payment process","Escrow, taxes, or insurance",13030,31.9
+"Servicing","Payment process","Trying to communicate with the company to fix an issue while managing or servicing your loan",10570,25.9
+"Servicing","Payment process","Payment process",8237,20.2
+"Servicing","Payment process","Loan sold or transferred to another company",2342,5.7
+"Servicing","Payment process","Fees charged",2059,5.0
+"Servicing","Payment process","Paying off the loan",1848,4.5
+"Servicing","Payment process","Private mortgage insurance (PMI)",1572,3.9
+"Servicing","Payment process","Lien release",640,1.6
+"Servicing","Payment process","Interest rate",506,1.2
+"Servicing","Struggling to pay","Trying to communicate with the company to fix an issue related to modification, forbearance, short sale, deed-in-lieu, bankruptcy, or foreclosure",8510,42.3
+"Servicing","Struggling to pay","Foreclosure",4324,21.5
+"Servicing","Struggling to pay","Applying for or obtaining a modification, forbearance plan, short sale, or deed-in-lieu",4320,21.5
+"Servicing","Struggling to pay","An existing modification, forbearance plan, short sale, or other loss mitigation relief",2982,14.8

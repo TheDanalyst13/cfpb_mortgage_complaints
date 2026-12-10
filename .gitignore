@@ -1,0 +1,14 @@
+# Data
+data/
+*.csv
+!results/*.csv
+*.parquet
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
