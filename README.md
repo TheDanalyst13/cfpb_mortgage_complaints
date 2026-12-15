@@ -3,6 +3,7 @@
 An analysis of 18.2 million consumer complaints submitted to the Consumer Financial Protection Bureau (CFPB), comparing mortgage complaints with other financial products and identifying what drives them, written from a mortgage servicing operations perspective.
  
 **Tools:** PostgreSQL · Python (pandas, SQLAlchemy) · uv · Git · Tableau Public (planned)
+**Interactive dashboard:** [Mortgage Servicing Complaints on Tableau Public](https://public.tableau.com/views/MortgageServicingComplaintsCFPBAnalysis/CFPBMortgageComplaints)
  
 ---
  
@@ -143,7 +144,7 @@ Every decision and the evidence behind it is recorded in [docs/process_log.md](d
  
 - [ ] **Servicer comparison (Analysis 6):** map renamed companies, then compare relief, late-response and non-response rates for the largest mortgage servicers in 2023–2025 to see whether the rise in non-response is industry-wide or concentrated
 - [ ] **Geography (Analysis 7):** mortgage complaints by state, per capita
-- [ ] **Tableau Public dashboard:** issue mix over time, outcomes vs. peer products, and the post-2023 divergence
+- [x] **Tableau Public dashboard:** issue mix over time, outcomes vs. peer products, and the post-2023 divergence
 - [ ] **Faster load:** replace the pandas insert with PostgreSQL `COPY`
 - [ ] **Data refresh:** rerun the pipeline on a newer download to see whether the 2023–2025 trends continue
  
